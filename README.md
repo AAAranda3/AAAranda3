@@ -115,11 +115,17 @@
       <sub>Android · Native Android app</sub>
     </td>
   </tr>
+  <tr>
+    <td width="340"><a href="https://github.com/AAAranda3/StarkTechnicalSeniorMobileApp"><img src="assets/stark.jpg" alt="Stark VARG Telemetry" width="340" /></a></td>
+    <td valign="middle">
+      <h3><a href="https://github.com/AAAranda3/StarkTechnicalSeniorMobileApp">Stark VARG Telemetry</a></h3>
+      <p>Senior technical exercise: telemetry app for the Stark VARG electric motorcycle — battery and charging, M1–M5 power modes, powertrain monitoring and circuit GPS trace, with <b>Clean Architecture</b> and a dark cockpit UI.</p>
+      <p><img src="https://img.shields.io/badge/Kotlin-0B3D5C?style=flat-square" alt="Kotlin" /> <img src="https://img.shields.io/badge/Jetpack_Compose-0B3D5C?style=flat-square" alt="Jetpack Compose" /> <img src="https://img.shields.io/badge/Hilt-0B3D5C?style=flat-square" alt="Hilt" /> <img src="https://img.shields.io/badge/Clean_Architecture-3A8DBF?style=flat-square" alt="Clean Architecture" /></p>
+      <sub>Open source · <a href="https://github.com/AAAranda3/StarkTechnicalSeniorMobileApp">View code</a></sub>
+    </td>
+  </tr>
 </table>
 
-<p align="center">
-  Also: <a href="https://github.com/AAAranda3/StarkTechnicalSeniorMobileApp"><b>Stark VARG Telemetry</b></a> — Clean Architecture + Compose senior technical exercise.
-</p>
 
 ---
 
