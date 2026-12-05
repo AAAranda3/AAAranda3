@@ -80,7 +80,7 @@
 
 <table>
   <tr>
-    <td width="340"><a href="https://houseofdeskmat.com"><img src="assets/deskmat.jpg" alt="The House of Deskmat" width="340" /></a></td>
+    <td width="340"><a href="https://houseofdeskmat.com"><img src="assets/deskmat-configurator.jpg" alt="The House of Deskmat" width="340" /></a></td>
     <td valign="middle">
       <h3><a href="https://houseofdeskmat.com">The House of Deskmat</a></h3>
       <p>Online store for custom desk mats with a <b>real-time 3D configurator</b> and a 1:1 desk scene. Stripe checkout, Correos shipping automation and 4 languages.</p>
