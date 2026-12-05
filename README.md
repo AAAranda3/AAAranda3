@@ -8,8 +8,8 @@
 
 <br/>
 
-<a href="https://www.arnaualvarez.dev"><img src="https://img.shields.io/badge/Portfolio_%C2%B7_arnaualvarez.dev-2C5364?style=for-the-badge" alt="Portfolio · arnaualvarez.dev" /></a>
-<a href="https://www.linkedin.com/in/arnaualvarezaranda"><img src="https://img.shields.io/badge/LinkedIn-2C5364?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.arnaualvarez.dev"><img src="https://img.shields.io/badge/Portfolio_%C2%B7_arnaualvarez.dev-0B3D5C?style=for-the-badge" alt="Portfolio · arnaualvarez.dev" /></a>
+<a href="https://www.linkedin.com/in/arnaualvarezaranda"><img src="https://img.shields.io/badge/LinkedIn-0B3D5C?style=for-the-badge" alt="LinkedIn" /></a>
 
 </div>
 
@@ -26,53 +26,53 @@
 ### Tech stack
 
 **Mobile development**<br/>
-<img src="https://img.shields.io/badge/Kotlin-2C5364?style=for-the-badge" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Java-2C5364?style=for-the-badge" alt="Java" />
-<img src="https://img.shields.io/badge/Jetpack_Compose-2C5364?style=for-the-badge" alt="Jetpack Compose" />
-<img src="https://img.shields.io/badge/Android_SDK-2C5364?style=for-the-badge" alt="Android SDK" />
-<img src="https://img.shields.io/badge/MVVM_%2F_Clean_Arch-2C5364?style=for-the-badge" alt="MVVM / Clean Arch" />
-<img src="https://img.shields.io/badge/Coroutines_%26_Flow-2C5364?style=for-the-badge" alt="Coroutines & Flow" />
-<img src="https://img.shields.io/badge/Dagger_%2F_Hilt-2C5364?style=for-the-badge" alt="Dagger / Hilt" />
-<img src="https://img.shields.io/badge/RxJava_%2F_RxKotlin-2C5364?style=for-the-badge" alt="RxJava / RxKotlin" />
-<img src="https://img.shields.io/badge/Firebase-2C5364?style=for-the-badge" alt="Firebase" />
-<img src="https://img.shields.io/badge/Kotlin_Multiplatform-2C5364?style=for-the-badge" alt="Kotlin Multiplatform" />
+<img src="https://img.shields.io/badge/Kotlin-0B3D5C?style=for-the-badge" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Java-0B3D5C?style=for-the-badge" alt="Java" />
+<img src="https://img.shields.io/badge/Jetpack_Compose-0B3D5C?style=for-the-badge" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/Android_SDK-0B3D5C?style=for-the-badge" alt="Android SDK" />
+<img src="https://img.shields.io/badge/MVVM_%2F_Clean_Arch-0B3D5C?style=for-the-badge" alt="MVVM / Clean Arch" />
+<img src="https://img.shields.io/badge/Coroutines_%26_Flow-0B3D5C?style=for-the-badge" alt="Coroutines & Flow" />
+<img src="https://img.shields.io/badge/Dagger_%2F_Hilt-0B3D5C?style=for-the-badge" alt="Dagger / Hilt" />
+<img src="https://img.shields.io/badge/RxJava_%2F_RxKotlin-0B3D5C?style=for-the-badge" alt="RxJava / RxKotlin" />
+<img src="https://img.shields.io/badge/Firebase-0B3D5C?style=for-the-badge" alt="Firebase" />
+<img src="https://img.shields.io/badge/Kotlin_Multiplatform-0B3D5C?style=for-the-badge" alt="Kotlin Multiplatform" />
 
 **IoT & hardware**<br/>
-<img src="https://img.shields.io/badge/ESP32-2C5364?style=for-the-badge" alt="ESP32" />
-<img src="https://img.shields.io/badge/Arduino-2C5364?style=for-the-badge" alt="Arduino" />
-<img src="https://img.shields.io/badge/Raspberry_Pi-2C5364?style=for-the-badge" alt="Raspberry Pi" />
-<img src="https://img.shields.io/badge/C-2C5364?style=for-the-badge" alt="C" />
-<img src="https://img.shields.io/badge/C%2B%2B-2C5364?style=for-the-badge" alt="C++" />
-<img src="https://img.shields.io/badge/MicroPython-2C5364?style=for-the-badge" alt="MicroPython" />
-<img src="https://img.shields.io/badge/LoRa_%2F_LoRaWAN-2C5364?style=for-the-badge" alt="LoRa / LoRaWAN" />
-<img src="https://img.shields.io/badge/BLE-2C5364?style=for-the-badge" alt="BLE" />
-<img src="https://img.shields.io/badge/I2C_%2F_SPI-2C5364?style=for-the-badge" alt="I2C / SPI" />
-<img src="https://img.shields.io/badge/Sensors-2C5364?style=for-the-badge" alt="Sensors" />
+<img src="https://img.shields.io/badge/ESP32-0B3D5C?style=for-the-badge" alt="ESP32" />
+<img src="https://img.shields.io/badge/Arduino-0B3D5C?style=for-the-badge" alt="Arduino" />
+<img src="https://img.shields.io/badge/Raspberry_Pi-0B3D5C?style=for-the-badge" alt="Raspberry Pi" />
+<img src="https://img.shields.io/badge/C-0B3D5C?style=for-the-badge" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-0B3D5C?style=for-the-badge" alt="C++" />
+<img src="https://img.shields.io/badge/MicroPython-0B3D5C?style=for-the-badge" alt="MicroPython" />
+<img src="https://img.shields.io/badge/LoRa_%2F_LoRaWAN-0B3D5C?style=for-the-badge" alt="LoRa / LoRaWAN" />
+<img src="https://img.shields.io/badge/BLE-0B3D5C?style=for-the-badge" alt="BLE" />
+<img src="https://img.shields.io/badge/I2C_%2F_SPI-0B3D5C?style=for-the-badge" alt="I2C / SPI" />
+<img src="https://img.shields.io/badge/Sensors-0B3D5C?style=for-the-badge" alt="Sensors" />
 
 **Web technologies**<br/>
-<img src="https://img.shields.io/badge/TypeScript-5B4B8A?style=for-the-badge" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-5B4B8A?style=for-the-badge" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-5B4B8A?style=for-the-badge" alt="Next.js" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-5B4B8A?style=for-the-badge" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Three.js-5B4B8A?style=for-the-badge" alt="Three.js" />
-<img src="https://img.shields.io/badge/Node.js-5B4B8A?style=for-the-badge" alt="Node.js" />
-<img src="https://img.shields.io/badge/REST_APIs-5B4B8A?style=for-the-badge" alt="REST APIs" />
-<img src="https://img.shields.io/badge/Supabase-5B4B8A?style=for-the-badge" alt="Supabase" />
-<img src="https://img.shields.io/badge/PostgreSQL-5B4B8A?style=for-the-badge" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MySQL-5B4B8A?style=for-the-badge" alt="MySQL" />
-<img src="https://img.shields.io/badge/Stripe-5B4B8A?style=for-the-badge" alt="Stripe" />
-<img src="https://img.shields.io/badge/Vercel-5B4B8A?style=for-the-badge" alt="Vercel" />
+<img src="https://img.shields.io/badge/TypeScript-1D6A96?style=for-the-badge" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-1D6A96?style=for-the-badge" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-1D6A96?style=for-the-badge" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-1D6A96?style=for-the-badge" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Three.js-1D6A96?style=for-the-badge" alt="Three.js" />
+<img src="https://img.shields.io/badge/Node.js-1D6A96?style=for-the-badge" alt="Node.js" />
+<img src="https://img.shields.io/badge/REST_APIs-1D6A96?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Supabase-1D6A96?style=for-the-badge" alt="Supabase" />
+<img src="https://img.shields.io/badge/PostgreSQL-1D6A96?style=for-the-badge" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MySQL-1D6A96?style=for-the-badge" alt="MySQL" />
+<img src="https://img.shields.io/badge/Stripe-1D6A96?style=for-the-badge" alt="Stripe" />
+<img src="https://img.shields.io/badge/Vercel-1D6A96?style=for-the-badge" alt="Vercel" />
 
 **Tools & processes**<br/>
-<img src="https://img.shields.io/badge/Git_%2F_GitHub-8A6A1F?style=for-the-badge" alt="Git / GitHub" />
-<img src="https://img.shields.io/badge/CI%2FCD-8A6A1F?style=for-the-badge" alt="CI/CD" />
-<img src="https://img.shields.io/badge/Jira_%2F_Agile-8A6A1F?style=for-the-badge" alt="Jira / Agile" />
-<img src="https://img.shields.io/badge/JUnit_%2F_Espresso-8A6A1F?style=for-the-badge" alt="JUnit / Espresso" />
-<img src="https://img.shields.io/badge/Docker-8A6A1F?style=for-the-badge" alt="Docker" />
-<img src="https://img.shields.io/badge/Linux_%2F_Bash-8A6A1F?style=for-the-badge" alt="Linux / Bash" />
-<img src="https://img.shields.io/badge/Python-8A6A1F?style=for-the-badge" alt="Python" />
-<img src="https://img.shields.io/badge/Vitest-8A6A1F?style=for-the-badge" alt="Vitest" />
-<img src="https://img.shields.io/badge/Playwright-8A6A1F?style=for-the-badge" alt="Playwright" />
+<img src="https://img.shields.io/badge/Git_%2F_GitHub-3A8DBF?style=for-the-badge" alt="Git / GitHub" />
+<img src="https://img.shields.io/badge/CI%2FCD-3A8DBF?style=for-the-badge" alt="CI/CD" />
+<img src="https://img.shields.io/badge/Jira_%2F_Agile-3A8DBF?style=for-the-badge" alt="Jira / Agile" />
+<img src="https://img.shields.io/badge/JUnit_%2F_Espresso-3A8DBF?style=for-the-badge" alt="JUnit / Espresso" />
+<img src="https://img.shields.io/badge/Docker-3A8DBF?style=for-the-badge" alt="Docker" />
+<img src="https://img.shields.io/badge/Linux_%2F_Bash-3A8DBF?style=for-the-badge" alt="Linux / Bash" />
+<img src="https://img.shields.io/badge/Python-3A8DBF?style=for-the-badge" alt="Python" />
+<img src="https://img.shields.io/badge/Vitest-3A8DBF?style=for-the-badge" alt="Vitest" />
+<img src="https://img.shields.io/badge/Playwright-3A8DBF?style=for-the-badge" alt="Playwright" />
 
 ---
 
@@ -80,33 +80,39 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://houseofdeskmat.com"><img src="https://houseofdeskmat.com/images/studio-desk-setup.jpg" alt="The House of Deskmat" width="100%" /></a>
-      <h4><a href="https://houseofdeskmat.com">The House of Deskmat</a></h4>
-      Online store for custom desk mats with a <b>real-time 3D configurator</b> and a 1:1 desk scene. Stripe checkout, Correos shipping automation, 4 languages.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-5B4B8A?style=flat-square" alt="Next.js" /> <img src="https://img.shields.io/badge/Three.js-5B4B8A?style=flat-square" alt="Three.js" /> <img src="https://img.shields.io/badge/Stripe-5B4B8A?style=flat-square" alt="Stripe" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://houseofplaymat.com"><img src="https://houseofplaymat.com/og-image-v2.jpg" alt="The House of Playmat" width="100%" /></a>
-      <h4><a href="https://houseofplaymat.com">The House of Playmat</a></h4>
-      Custom playmats for Magic, Pokémon, Yu-Gi-Oh! and Lorcana. Live customizer, admin back office and an in-house <b>ad video generator</b>.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-5B4B8A?style=flat-square" alt="Next.js" /> <img src="https://img.shields.io/badge/Vercel_Blob-5B4B8A?style=flat-square" alt="Vercel Blob" /> <img src="https://img.shields.io/badge/Resend-5B4B8A?style=flat-square" alt="Resend" />
+    <td width="340"><a href="https://houseofdeskmat.com"><img src="assets/deskmat.jpg" alt="The House of Deskmat" width="340" /></a></td>
+    <td valign="middle">
+      <h3><a href="https://houseofdeskmat.com">The House of Deskmat</a></h3>
+      <p>Online store for custom desk mats with a <b>real-time 3D configurator</b> and a 1:1 desk scene. Stripe checkout, Correos shipping automation and 4 languages.</p>
+      <p><img src="https://img.shields.io/badge/Next.js-1D6A96?style=flat-square" alt="Next.js" /> <img src="https://img.shields.io/badge/Three.js-1D6A96?style=flat-square" alt="Three.js" /> <img src="https://img.shields.io/badge/Stripe-1D6A96?style=flat-square" alt="Stripe" /></p>
+      <sub>Live store · <a href="https://houseofdeskmat.com">houseofdeskmat.com</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://smashcoach-lilac.vercel.app">Smash Coach</a></h4>
-      Platform for padel coaches and students: bookings, real-time chat, progress tracking, billing and <b>AI insights</b>. Installable PWA.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/React-5B4B8A?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Supabase-5B4B8A?style=flat-square" alt="Supabase" /> <img src="https://img.shields.io/badge/Gemini-5B4B8A?style=flat-square" alt="Gemini" />
+    <td width="340"><a href="https://houseofplaymat.com"><img src="assets/playmat.jpg" alt="The House of Playmat" width="340" /></a></td>
+    <td valign="middle">
+      <h3><a href="https://houseofplaymat.com">The House of Playmat</a></h3>
+      <p>Custom playmats for Magic, Pokémon, Yu-Gi-Oh! and Lorcana. Live customizer, admin back office and an in-house <b>ad video generator</b>.</p>
+      <p><img src="https://img.shields.io/badge/Next.js-1D6A96?style=flat-square" alt="Next.js" /> <img src="https://img.shields.io/badge/Vercel_Blob-1D6A96?style=flat-square" alt="Vercel Blob" /> <img src="https://img.shields.io/badge/Resend-1D6A96?style=flat-square" alt="Resend" /></p>
+      <sub>Live store · <a href="https://houseofplaymat.com">houseofplaymat.com</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <h4>Magic Life Counter</h4>
-      Android app for Magic: The Gathering — life, commander damage, poison, Monarch and dice, designed for a phone in the middle of the table.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Kotlin-2C5364?style=flat-square" alt="Kotlin" /> <img src="https://img.shields.io/badge/Jetpack_Compose-2C5364?style=flat-square" alt="Jetpack Compose" />
+  </tr>
+  <tr>
+    <td width="340"><a href="https://smashcoach-lilac.vercel.app"><img src="assets/smash.jpg" alt="Smash Coach" width="340" /></a></td>
+    <td valign="middle">
+      <h3><a href="https://smashcoach-lilac.vercel.app">Smash Coach</a></h3>
+      <p>Platform for padel coaches and students: bookings, real-time chat, progress tracking, billing and <b>AI insights</b>. Installable PWA.</p>
+      <p><img src="https://img.shields.io/badge/React-1D6A96?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Supabase-1D6A96?style=flat-square" alt="Supabase" /> <img src="https://img.shields.io/badge/Gemini-3A8DBF?style=flat-square" alt="Gemini" /></p>
+      <sub>Live app · <a href="https://smashcoach-lilac.vercel.app">smashcoach-lilac.vercel.app</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="340"><img src="assets/magic.jpg" alt="Magic Life Counter" width="340" /></td>
+    <td valign="middle">
+      <h3>Magic Life Counter</h3>
+      <p>Life totals, commander damage, poison, Monarch and dice for Magic: The Gathering — designed for a phone in the middle of the table.</p>
+      <p><img src="https://img.shields.io/badge/Kotlin-0B3D5C?style=flat-square" alt="Kotlin" /> <img src="https://img.shields.io/badge/Jetpack_Compose-0B3D5C?style=flat-square" alt="Jetpack Compose" /></p>
+      <sub>Android · Native Android app</sub>
     </td>
   </tr>
 </table>
