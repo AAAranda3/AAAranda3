@@ -98,12 +98,21 @@
     </td>
   </tr>
   <tr>
-    <td width="340"><a href="https://smashcoach-lilac.vercel.app"><img src="assets/smash.jpg" alt="Smash Coach" width="340" /></a></td>
+    <td width="340"><a href="https://smashcoach-lilac.vercel.app"><img src="assets/smash-app.jpg" alt="Smash Coach — trainer home, schedule, students and payments" width="340" /></a></td>
     <td valign="middle">
       <h3><a href="https://smashcoach-lilac.vercel.app">Smash Coach</a></h3>
       <p>Platform for padel coaches and students: bookings, real-time chat, progress tracking, billing and <b>AI insights</b>. Installable PWA.</p>
       <p><img src="https://img.shields.io/badge/React-1D6A96?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Supabase-1D6A96?style=flat-square" alt="Supabase" /> <img src="https://img.shields.io/badge/Gemini-3A8DBF?style=flat-square" alt="Gemini" /></p>
       <sub>Live app · <a href="https://smashcoach-lilac.vercel.app">smashcoach-lilac.vercel.app</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="340"><img src="assets/ironman.jpg" alt="Ironman Training Log" width="340" /></td>
+    <td valign="middle">
+      <h3>Ironman Training Log</h3>
+      <p>My road to a first Ironman: a 96-week plan synced live from <b>Strava</b> (webhooks), with training load, HR zones, medals with target dates, a consistency calendar, personal records and route heatmaps. Read-only share mode for friends.</p>
+      <p><img src="https://img.shields.io/badge/JavaScript-1D6A96?style=flat-square" alt="JavaScript" /> <img src="https://img.shields.io/badge/Strava_API-1D6A96?style=flat-square" alt="Strava API" /> <img src="https://img.shields.io/badge/Supabase-1D6A96?style=flat-square" alt="Supabase" /> <img src="https://img.shields.io/badge/Vercel_Functions-3A8DBF?style=flat-square" alt="Vercel Functions" /></p>
+      <sub>Personal PWA · Strava-synced</sub>
     </td>
   </tr>
   <tr>
